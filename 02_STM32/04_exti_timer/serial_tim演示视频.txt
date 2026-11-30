@@ -1,1 +1,1 @@
-serial_tim演示视频：sha256:8185b5f81bb652cd48215e2b5af17b222bd0fa19c4891d35cc1400087e0088b7
+serial_tim演示视频：https://github.com/llhmn/LightChaser-Training-76/releases/download/04_serial_tim/interrupt_tim.mp4
