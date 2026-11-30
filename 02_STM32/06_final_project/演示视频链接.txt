@@ -1,1 +1,1 @@
-演示视频链接 sha256:bafa4ae41b2074b82de9c2b5c46feb06fddcf8151ee7cc2ff4648e6333150dcd
+演示视频链接 https://github.com/llhmn/LightChaser-Training-76/releases/download/06_final_project/final_project.mp4
